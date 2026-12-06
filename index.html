@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Air at Ease clips</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE calm, warm, occasion page for a small professional buyer: unhurried, plain, exact
+   IDEA the seat-pocket card a nervous flyer pulls out: daylight sky, soft panels, one clear answer per panel
+   PICTURE the two sample clips as tall phone frames over a painted daylight sky, each one a play link
+   COLOUR deep daylight blue ground for the first band, white below, mustard (the passenger's cardigan) as the accent
+   TYPE Figtree 800 for headings, Figtree 400/600 for text
+   LAYOUT laptop: title and offer left, two phone frames right on the sky band; phone: title, frames, steps stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1724);--ink:light-dark(#12263a,#e8eef5);--soft:light-dark(#4a5d70,#a9b8c8);--sky:light-dark(#2f7fd0,#173a63);--sky2:light-dark(#8cc4f2,#24578f);--panel:light-dark(#f1f6fb,#16233a);--line:light-dark(#d6e2ee,#2a3b55);--gold:#e2a72e;--gold-ink:light-dark(#8a5a00,#f0c062)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,4.6vw,52px);text-wrap:balance}
+h2{font-size:clamp(26px,3vw,36px);text-wrap:balance;margin-bottom:14px}
+h3{font-size:19px;line-height:1.25;margin-bottom:6px}
+p{margin:0 0 12px}
+.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:linear-gradient(180deg,var(--sky) 0%,var(--sky2) 100%);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.brand{font-weight:600;opacity:.9;margin-bottom:18px}
+.lede{font-size:clamp(18px,1.6vw,20px);max-width:34em;margin:16px 0 22px;color:#eef6ff}
+.offerline{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 14px;font-weight:600;font-size:15px;white-space:nowrap}
+.chip.gold{background:var(--gold);border-color:var(--gold);color:#2b1d00}
+.phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.phone{position:relative;display:block;border-radius:26px;overflow:hidden;border:6px solid #0d1e31;background:#0d1e31;box-shadow:0 18px 40px rgba(6,24,46,.35);aspect-ratio:9/16;text-decoration:none}
+.phone img{width:100%;height:100%;object-fit:cover}
+.phone:nth-child(2){margin-top:44px}
+.play{position:absolute;left:50%;top:44%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(13,30,49,.62);display:grid;place-items:center;transition:transform .2s}
+.play::after{content:"";border-left:20px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:5px}
+.phone:hover .play,.phone:focus-visible .play{transform:scale(1.1)}
+.phone:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 14px;background:linear-gradient(180deg,transparent,rgba(8,22,38,.85));color:#fff;font-weight:600;font-size:15px;line-height:1.3}
+.cap small{display:block;font-weight:400;opacity:.85;font-size:13px;margin-top:2px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:8px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.step b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:#2b1d00;font-size:15px;margin-bottom:10px}
+.step p{color:var(--soft);font-size:16px;margin:0}
+.note{color:var(--soft);font-size:15px;margin-top:14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.pic{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.pic img{width:100%;aspect-ratio:4/3;object-fit:cover}
+ul.ticks{list-style:none;padding:0;margin:0 0 12px}
+ul.ticks li{position:relative;padding-left:28px;margin-bottom:8px}
+ul.ticks li::before{content:"";position:absolute;left:4px;top:.55em;width:12px;height:7px;border-left:3px solid var(--gold);border-bottom:3px solid var(--gold);transform:rotate(-45deg)}
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:6px}
+.price{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--bg)}
+.price.main{border:2px solid var(--gold);background:var(--panel)}
+.amt{font-size:clamp(32px,3.4vw,42px);font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+.price .per{color:var(--soft);font-size:15px;margin-bottom:10px}
+.panel{background:var(--panel)}
+.topics{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 0;padding:0;list-style:none}
+.topics li{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:7px 14px;font-size:15px}
+.topics li.made{border-color:var(--gold);font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--soft);font-size:15px}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px;list-style-position:outside}
+details p{color:var(--soft);margin:10px 0 0}
+.cta{background:var(--sky);color:#fff;text-align:left}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:center}
+.cta ol{margin:0;padding-left:22px}
+.cta li{margin-bottom:6px}
+footer{color:var(--soft);font-size:14px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.prices{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.hero .wrap,.two,.cta .wrap{grid-template-columns:minmax(0,1fr)}.phone:nth-child(2){margin-top:24px}}
+@media(max-width:600px){.steps{grid-template-columns:minmax(0,1fr)}table{font-size:14px}th,td{padding:8px 6px}}
+@media(prefers-reduced-motion:reduce){.play{transition:none}}
+</style>
+</head>
+<body>
+
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <div class="brand">Flight Deck Files · Air at Ease</div>
+      <h1>One flying worry, answered calmly in under a minute</h1>
+      <p class="lede">Short painted-cartoon clips for fear-of-flying courses, apps and airline support teams. Each clip starts inside a moment your clients recognise, answers it with one fact from an official source, and ends on one small thing they can do. White-label, so they carry your name, not ours.</p>
+      <div class="offerline">
+        <span class="chip gold">Free branded sample</span>
+        <span class="chip">3 clips from US$750</span>
+        <span class="chip">No call needed</span>
+      </div>
+    </div>
+    <div class="phones">
+      <a class="phone" href="https://youtu.be/WJdYUxfnDc8" aria-label="Watch the turbulence sample on YouTube">
+        <img src="m1_01_cup.jpg" alt="A passenger holds her coffee cup as the plane bumps">
+        <span class="play" aria-hidden="true"></span>
+        <span class="cap">Can turbulence break a plane?<small>Sample · about 1 minute</small></span>
+      </a>
+      <a class="phone" href="https://youtu.be/CSAOfuQLnGM" aria-label="Watch the seat belt sign sample on YouTube">
+        <img src="m2_01_lookup.jpg" alt="A passenger looks up at the glowing seat belt sign on a clear day">
+        <span class="play" aria-hidden="true"></span>
+        <span class="cap">Why is the seat belt sign on in a clear sky?<small>Sample · about 1 minute</small></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>How it works, by email from start to finish</h2>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Watch the two samples</h3><p>About two minutes in total. They are unlisted: only people with the link can see them.</p></div>
+      <div class="step"><b>2</b><h3>Get a free branded sample</h3><p>Reply with your logo and the name for the end card. We send back the turbulence clip with your end card, ready to show your team.</p></div>
+      <div class="step"><b>3</b><h3>Choose your topics</h3><p>Pick from the list below or name your own worry. We send the official sources for each topic in writing before we start.</p></div>
+      <div class="step"><b>4</b><h3>Sign and receive</h3><p>Sign a one-page licence order and pay the invoice. The order confirms the delivery date, and one round of changes is included.</p></div>
+    </div>
+    <p class="note">Every question is answered by email. We normally reply within one working day, Monday to Friday.</p>
+  </div>
+</section>
+
+<section class="band panel">
+  <div class="wrap two">
+    <div>
+      <h2>Calm by design, careful with facts</h2>
+      <ul class="ticks">
+        <li>Each clip answers one worry in 45 to 60 seconds, so it fits inside a lesson, an app screen or a pre-flight email.</li>
+        <li>Every factual line comes from an official source, such as the FAA's turbulence guidance and the US airworthiness rules (14 CFR Part 25). The sources are listed with each clip.</li>
+        <li>No crash footage, no shaking camera, no warning lights, no medical or therapy claims, and no promises the sources do not make.</li>
+        <li>Soft daylight colours, slow camera moves and a warm, unhurried voice.</li>
+        <li>Your pilot, therapist or other qualified reviewer can review each clip before publication. One round of changes from their written notes is included.</li>
+      </ul>
+    </div>
+    <div class="pic"><img src="m2_03_cockpit.jpg" alt="Two pilots working calmly in a sunny cockpit"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Founding prices for the first programmes</h2>
+    <div class="prices">
+      <div class="price">
+        <h3>Free sample</h3>
+        <div class="amt">US$0</div>
+        <div class="per">one existing clip, your logo</div>
+        <ul class="ticks"><li>The turbulence clip with your end card</li><li>For internal review only</li><li>No obligation</li></ul>
+      </div>
+      <div class="price main">
+        <h3>Starter pack</h3>
+        <div class="amt">US$750</div>
+        <div class="per">3 clips, one-year licence</div>
+        <ul class="ticks"><li>Topics of your choice</li><li>Your logo, no Flight Deck Files branding</li><li>MP4 files plus caption files</li><li>One round of changes</li></ul>
+      </div>
+      <div class="price">
+        <h3>Programme pack</h3>
+        <div class="amt">US$1,500</div>
+        <div class="per">6 clips, one-year licence</div>
+        <ul class="ticks"><li>Everything in the starter pack</li><li>Six clips on topics of your choice</li><li>Other languages quoted separately</li></ul>
+      </div>
+    </div>
+    <p class="note">Prices are in US dollars and exclude any sales tax or VAT that applies. Founding prices apply to the first programmes we work with. Licences renew yearly at the same price if you want to keep using the clips.</p>
+  </div>
+</section>
+
+<section class="band panel">
+  <div class="wrap">
+    <h2>Topics we can make</h2>
+    <p>The two marked topics exist today. The others are made to order, each from official sources we confirm with you first.</p>
+    <ul class="topics">
+      <li class="made">Can turbulence break a plane?</li>
+      <li class="made">Why is the seat belt sign on in a clear sky?</li>
+      <li>What are the sounds after takeoff?</li>
+      <li>Why do the engines suddenly get quieter?</li>
+      <li>Why do the wings bend?</li>
+      <li>What does the crew do when it gets bumpy?</li>
+      <li>Why did we go around instead of landing?</li>
+      <li>Why are we circling before landing?</li>
+      <li>What was that thud under the floor?</li>
+      <li>Why do the cabin lights dim for landing?</li>
+      <li>Your own topic</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>What the licence covers</h2>
+      <div class="scroll">
+        <table>
+          <tr><th>Where</th><td>One named programme or product of yours: its course, app, learning platform, website, customer emails and live sessions run by your instructors. Worldwide, for one year.</td></tr>
+          <tr><th>Type</th><td>Non-exclusive. Exclusive rights are quoted separately.</td></tr>
+          <tr><th>Branding</th><td>Your logo on the end card. No Flight Deck Files branding or calls to action.</td></tr>
+          <tr><th>Your edits</th><td>You may add your logo, trim the start or end, and translate the captions. Changes to the narration or pictures go through us, so the facts stay sourced.</td></tr>
+          <tr><th>Files</th><td>Vertical MP4, 1080×1920, 30 fps, H.264 with AAC stereo sound; an SRT caption file and a plain-text transcript for each clip. A square or wide version on request.</td></tr>
+          <tr><th>Timing</th><td>Licensed clips are targeted for delivery within ten working days after we receive the signed order, cleared payment, the approved topics and your logo. The order confirms the delivery date. Changes from your notes follow within five working days.</td></tr>
+          <tr><th>Fact updates</th><td>If a cited source changes during the licence, we review the affected line and agree any needed correction with you. Substantial re-recording or redesign is quoted separately.</td></tr>
+          <tr><th>Copyright</th><td>Stays with Flight Deck Files; you receive a licence to use the clips. The project files stay with us.</td></tr>
+          <tr><th>Not included</th><td>Paid advertising, resale, sublicensing, broadcast, or use by other companies.</td></tr>
+          <tr><th>Cancelling</th><td>Cancel before production starts for a refund of amounts paid. After production starts, completed work is not refundable; the licence order states any remaining refund or balance.</td></tr>
+          <tr><th>Renewal</th><td>Yearly at the same price. If you do not renew, you stop using the clips when the year ends.</td></tr>
+        </table>
+      </div>
+    </div>
+    <div>
+      <h2>Questions people ask</h2>
+      <details><summary>Are the clips reviewed by a pilot?</summary><p>Each fact is taken from an official source, which we list with the clip. Your pilot, therapist or other qualified reviewer can review every clip before publication, and one round of changes from their written notes is included.</p></details>
+      <details><summary>Can we change the wording?</summary><p>Yes. One round of changes is included, so your course's own language and advice can match the clip.</p></details>
+      <details><summary>Do you make other languages?</summary><p>Yes. We can make other-language versions with a new voice and captions. Tell us which languages and we quote them by email.</p></details>
+      <details><summary>Are the clips accessible?</summary><p>Every clip comes with an SRT caption file and a plain-text transcript. Audio description, sign-language versions and formal accessibility conformance are not included unless agreed separately.</p></details>
+      <details><summary>Who are the people in the clips?</summary><p>Fictional painted characters. They are not real crew or passengers and are not named on screen.</p></details>
+      <details><summary>Can we use them in ads?</summary><p>Not under the standard licence. Ask, and we will quote an advertising licence.</p></details>
+      <details><summary>Could a clip make someone more anxious?</summary><p>The clips contain no crash footage, alarms, shaking camera or dramatic music, and each ends on one small thing the passenger can do. They are designed to be calm, but we cannot guarantee how every viewer will respond, which is why your own reviewer sees them first.</p></details>
+      <details><summary>Who is responsible for what the clips say?</summary><p>We provide the sources and correct factual errors identified during the licence term. The clips are general information, not medical, therapy or professional aviation advice. The licence order states each side's responsibilities, the liability limits, the governing law and the refund terms; we send it with your sample.</p></details>
+      <details><summary>Can our instructors show them in live sessions?</summary><p>Yes. Live sessions run by your own instructors are included.</p></details>
+      <details><summary>How do we pay?</summary><p>You receive an invoice with the licence order. Work starts once the order is signed.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band cta">
+  <div class="wrap">
+    <div>
+      <h2>Ready for your free branded sample?</h2>
+      <ol>
+        <li>Reply to the email that brought you here.</li>
+        <li>Attach your logo (PNG or JPG) and the name to show on the end card.</li>
+        <li>We send back your sample, with the one-page licence order, so your team can review both.</li>
+      </ol>
+    </div>
+    <div class="pic"><img src="m1_06_sign.jpg" alt="A flight attendant walks the aisle past a smiling passenger"></div>
+  </div>
+</section>
+
+<section class="band">
+  <footer class="wrap">
+    <p>Air at Ease is made by Flight Deck Files, an independent studio that makes short animated films about aviation. Not affiliated with or endorsed by any airline, aircraft manufacturer or regulator. The clips are general information, not medical, therapy or professional aviation advice.</p>
+    <p>© 2026 Flight Deck Files</p>
+  </footer>
+</section>
+
+</body>
+</html>
